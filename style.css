@@ -1,0 +1,80 @@
+body {
+    display: flexbox;
+    justify-content: center;
+    flex-direction: column;
+    font-family: Arial, sans-serif;
+    background-color: #eee9e4;
+    margin: 0;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+h1 {
+    color: #2c3e50;
+}
+
+#judul {
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    color: #2c3e50;
+}
+
+th {
+    background-color:#2c3e50;
+}
+
+table {
+    width: 75%;
+    margin-left: auto;
+    margin-right: auto;
+    border-collapse: collapse;
+    margin: 0 auto;
+    background-color: #ffffff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+td {
+    width: 25%;
+    padding: 10px;
+    vertical-align: middle;
+    border: 1px solid #eee9e4;
+    text-align: left;
+    /* vertical-align: top; */
+}
+
+#jdl {
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+    padding-bottom: 10px;
+    color: #eee9e4;
+}
+
+#accdnt {
+    font-weight: bold;
+    color: #2c3e50;
+    display: inline;
+    margin-right: 5px;
+}
+
+#uOpt, #uType, #uDate, #uRoute, #uCause, #uFatal, #uSrv {
+
+    display: inline;
+    color: #2c3e50;
+}
+
+.sumber a {
+    color: black;
+    text-decoration: none;
+}
+    
+img {
+    width: 60%;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    justify-content: center;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
